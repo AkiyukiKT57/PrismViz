@@ -1,0 +1,16 @@
+[package]
+name = "prism-render"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+bytemuck.workspace = true
+glam.workspace = true
+image.workspace = true
+wgpu.workspace = true
+pollster.workspace = true
+fontdue.workspace = true
+tracing.workspace = true
+prism-audio.workspace = true
+prism-scene.workspace = true

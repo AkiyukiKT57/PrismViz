@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/prism-audio",
+    "crates/prism-scene",
+    "crates/prism-render",
+    "crates/prism-export",
+    "crates/prism-app",
+    "crates/prism-ffi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["AkiyukiKT"]
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+anyhow = "1.0"
+thiserror = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+glam = { version = "0.34", features = ["serde", "bytemuck"] }
+bytemuck = { version = "1.25", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+wgpu = "30.0"
+eframe = "0.38.1"
+pollster = "0.4"
+rustfft = "6.4"
+symphonia = { version = "0.5", features = ["mp3", "flac", "wav", "ogg", "vorbis", "aac", "alac", "isomp4", "pcm"] }
+lofty = "0.22"
+fontdue = "0.9"
+cpal = "0.15"
+clap = { version = "4.5", features = ["derive"] }
+rfd = "0.15"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+prism-audio = { path = "crates/prism-audio" }
+prism-scene = { path = "crates/prism-scene" }
+prism-render = { path = "crates/prism-render" }
+prism-export = { path = "crates/prism-export" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"

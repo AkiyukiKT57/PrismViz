@@ -1,0 +1,15 @@
+[package]
+name = "prism-export"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+image.workspace = true
+wgpu.workspace = true
+pollster.workspace = true
+tracing.workspace = true
+prism-audio.workspace = true
+prism-scene.workspace = true
+prism-render.workspace = true
